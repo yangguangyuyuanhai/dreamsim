@@ -1,0 +1,20 @@
+# 忽略权重和模型文件
+weights/
+models/
+sam3/
+*.pt
+*.pth
+*.onnx
+*.bin
+
+# 忽略缓存和临时文件
+hf_cache/
+temp_uploads/
+__pycache__/
+.ipynb_checkpoints/
+
+# 忽略日志和输出
+nohup.out
+streamlit_log.txt
+*.log
+debug_raw_heatmap.png
